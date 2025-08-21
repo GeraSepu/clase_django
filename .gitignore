@@ -1,0 +1,40 @@
+# Entornos virtuales
+venv/
+env/
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+
+# Archivos temporales
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE (VSCode, PyCharm, etc.)
+.vscode/
+.idea/
+
+# Archivos de compilación
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Archivos de coverage / tests
+.coverage
+htmlcov/
+
+# Archivos de Django
+staticfiles/
+media/
